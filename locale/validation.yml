@@ -16,6 +16,8 @@ validation:
   boolean: 'Pole :attribute musí byť buď áno alebo nie.'
   distinct: 'Pole :attribute má duplicitnú hodnotu.'
   exists: 'Vybraná hodnota :attribute je neplatná.'
+  file_too_large: 'Pole :attribute je príliš veľké.'
+  file_upload_failed: 'Pole :attribute sa nepodarilo nahrať.'
   filled: 'Pole :attribute musí mať hodnotu.'
   in: 'Vybraná hodnota :attribute je neplatná.'
   not_in: 'Vybraná hodnota :attribute je neplatná.'
